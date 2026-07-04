@@ -1,0 +1,98 @@
+[
+  {
+    "seed_key": "recruiter_screen_tomorrow",
+    "title": "Recruiter Screen - LoVasco Consulting",
+    "description": "30-minute introductory call with the LoVasco recruiting team.",
+    "attendees": [
+      { "email": "recruiter@lovasco-consulting.com", "name": "Alex Recruiter" },
+      { "email": "demo@preploop.ai", "name": "Demo User" }
+    ],
+    "organizer_email": "recruiter@lovasco-consulting.com",
+    "start_offset_days": 1,
+    "start_hour": 10,
+    "duration_minutes": 30,
+    "meeting_link": "https://zoom.us/j/1111111111",
+    "location": null,
+    "event_type": "recruiter_call",
+    "related_thread_seed_key": "recruiter_confirmation",
+    "related_doc_seed_keys": ["resume_summary", "sample_job_description"]
+  },
+  {
+    "seed_key": "technical_interview_next_week",
+    "title": "Technical Interview - Software Engineer, LoVasco Consulting",
+    "description": "Onsite (virtual) technical interview covering system design and coding.",
+    "attendees": [
+      { "email": "eng.lead@lovasco-consulting.com", "name": "Jordan Lee" },
+      { "email": "demo@preploop.ai", "name": "Demo User" }
+    ],
+    "organizer_email": "eng.lead@lovasco-consulting.com",
+    "start_offset_days": 8,
+    "start_hour": 14,
+    "duration_minutes": 60,
+    "meeting_link": "https://zoom.us/j/2222222222",
+    "location": null,
+    "event_type": "technical_interview",
+    "related_thread_seed_key": "recruiter_availability_ask",
+    "related_doc_seed_keys": [
+      "resume_summary",
+      "simons_hpc_project",
+      "sample_job_description",
+      "sample_company_note"
+    ]
+  },
+  {
+    "seed_key": "professor_research_meeting",
+    "title": "Research Check-in with Prof. Chen",
+    "description": "Weekly progress check-in on the HPC job-scheduling project.",
+    "attendees": [
+      { "email": "prof.chen@university.edu", "name": "Prof. Chen" },
+      { "email": "demo@preploop.ai", "name": "Demo User" }
+    ],
+    "organizer_email": "prof.chen@university.edu",
+    "start_offset_days": 2,
+    "start_hour": 15,
+    "duration_minutes": 30,
+    "meeting_link": null,
+    "location": "Simons Computing Building, Room 214",
+    "event_type": "professor_research_meeting",
+    "related_thread_seed_key": "professor_research_meeting_email",
+    "related_doc_seed_keys": ["simons_hpc_project"]
+  },
+  {
+    "seed_key": "team_project_meeting",
+    "title": "Weekly Team Sync - Platform Team",
+    "description": "Standing weekly sync to review sprint progress and blockers.",
+    "attendees": [
+      { "email": "teammate1@amadeus.com", "name": "Sam" },
+      { "email": "teammate2@amadeus.com", "name": "Priya" },
+      { "email": "demo@preploop.ai", "name": "Demo User" }
+    ],
+    "organizer_email": "teammate1@amadeus.com",
+    "start_offset_days": 3,
+    "start_hour": 9,
+    "duration_minutes": 30,
+    "meeting_link": "https://meet.google.com/abc-defg-hij",
+    "location": null,
+    "event_type": "team_sync",
+    "related_thread_seed_key": null,
+    "related_doc_seed_keys": ["amadeus_experience"]
+  },
+  {
+    "seed_key": "networking_coffee_chat",
+    "title": "Coffee Chat - Networking with GlobalNOC Alum",
+    "description": "Informal networking conversation about careers in network operations and monitoring.",
+    "attendees": [
+      { "email": "alum@globalnoc-alumni.org", "name": "Taylor Alum" },
+      { "email": "demo@preploop.ai", "name": "Demo User" }
+    ],
+    "organizer_email": "alum@globalnoc-alumni.org",
+    "start_offset_days": 5,
+    "start_hour": 11,
+    "duration_minutes": 30,
+    "meeting_link": "https://zoom.us/j/3333333333",
+    "location": null,
+    "event_type": "networking",
+    "related_thread_seed_key": null,
+    "related_doc_seed_keys": ["globalnoc_experience"]
+  }
+]

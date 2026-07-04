@@ -1,0 +1,191 @@
+[
+  {
+    "seed_key": "recruiter_availability_ask",
+    "subject": "Interview availability - Software Engineer role at LoVasco Consulting",
+    "snippet": "Hi, thanks for applying! Could you share your availability for a first-round call this week?",
+    "participants": ["recruiter@lovasco-consulting.com", "demo@preploop.ai"],
+    "days_ago": 2,
+    "category": "job_recruiter",
+    "priority": "high",
+    "suggested_action": "Reply with 2-3 available time slots this week",
+    "deadline_days_from_now": 1,
+    "confidence": 0.93,
+    "needs_human_review": true,
+    "raw_messages": [
+      {
+        "from": "recruiter@lovasco-consulting.com",
+        "to": ["demo@preploop.ai"],
+        "date_offset_days_ago": 2,
+        "body": "Hi! Thanks so much for applying to the Software Engineer role at LoVasco Consulting. Your background looks like a great fit. Could you share a few times you're free this week for a 30-minute first-round call with our recruiting team?"
+      }
+    ]
+  },
+  {
+    "seed_key": "recruiter_confirmation",
+    "subject": "Confirmed: Recruiter screen tomorrow at 10:00 AM",
+    "snippet": "Great, 10:00 AM tomorrow works well. I've sent a calendar invite with the Zoom link.",
+    "participants": ["recruiter@lovasco-consulting.com", "demo@preploop.ai"],
+    "days_ago": 1,
+    "category": "meeting_related",
+    "priority": "medium",
+    "suggested_action": "No reply needed - just prepare for the call",
+    "deadline_days_from_now": null,
+    "confidence": 0.9,
+    "needs_human_review": false,
+    "raw_messages": [
+      {
+        "from": "recruiter@lovasco-consulting.com",
+        "to": ["demo@preploop.ai"],
+        "date_offset_days_ago": 1,
+        "body": "Great, 10:00 AM tomorrow works well! I've sent a calendar invite with the Zoom link. Looking forward to chatting."
+      }
+    ]
+  },
+  {
+    "seed_key": "professor_research_meeting_email",
+    "subject": "Research check-in this week?",
+    "snippet": "Would you be free to meet Thursday to discuss progress on the HPC scheduling project?",
+    "participants": ["prof.chen@university.edu", "demo@preploop.ai"],
+    "days_ago": 3,
+    "category": "meeting_related",
+    "priority": "medium",
+    "suggested_action": "Confirm meeting time and prepare a brief progress update",
+    "deadline_days_from_now": 2,
+    "confidence": 0.85,
+    "needs_human_review": false,
+    "raw_messages": [
+      {
+        "from": "prof.chen@university.edu",
+        "to": ["demo@preploop.ai"],
+        "date_offset_days_ago": 3,
+        "body": "Hi, would you be free to meet this week to discuss progress on the HPC job-scheduling project? I'd like to hear about the throughput experiments and talk about next steps for the paper."
+      }
+    ]
+  },
+  {
+    "seed_key": "lovasco_job_thread",
+    "subject": "Your application to LoVasco Consulting",
+    "snippet": "We've received your application and will be in touch within the next week.",
+    "participants": ["careers@lovasco-consulting.com", "demo@preploop.ai"],
+    "days_ago": 6,
+    "category": "job_recruiter",
+    "priority": "low",
+    "suggested_action": "No action needed - awaiting response",
+    "deadline_days_from_now": null,
+    "confidence": 0.8,
+    "needs_human_review": false,
+    "raw_messages": [
+      {
+        "from": "careers@lovasco-consulting.com",
+        "to": ["demo@preploop.ai"],
+        "date_offset_days_ago": 6,
+        "body": "Thank you for applying to the Software Engineer position at LoVasco Consulting. We've received your application and our recruiting team will be in touch within the next week."
+      }
+    ]
+  },
+  {
+    "seed_key": "tern_engineer_followup",
+    "subject": "Following up - Implementation Engineer interview",
+    "snippet": "It was great speaking with you last week. Wanted to check in on next steps.",
+    "participants": ["hiring@tern.io", "demo@preploop.ai"],
+    "days_ago": 8,
+    "category": "waiting_on_someone",
+    "priority": "medium",
+    "suggested_action": "Send a polite follow-up asking about timeline",
+    "deadline_days_from_now": null,
+    "confidence": 0.78,
+    "needs_human_review": true,
+    "raw_messages": [
+      {
+        "from": "demo@preploop.ai",
+        "to": ["hiring@tern.io"],
+        "date_offset_days_ago": 8,
+        "body": "Thank you again for the conversation last week about the Implementation Engineer role - I really enjoyed learning more about the team. Wanted to check in on timing for next steps whenever you have an update."
+      }
+    ]
+  },
+  {
+    "seed_key": "general_newsletter",
+    "subject": "This week in tech: 5 stories you missed",
+    "snippet": "Your weekly roundup of the biggest stories in software and AI.",
+    "participants": ["newsletter@techdigest.io", "demo@preploop.ai"],
+    "days_ago": 1,
+    "category": "fyi_only",
+    "priority": "low",
+    "suggested_action": "No action needed",
+    "deadline_days_from_now": null,
+    "confidence": 0.97,
+    "needs_human_review": false,
+    "raw_messages": [
+      {
+        "from": "newsletter@techdigest.io",
+        "to": ["demo@preploop.ai"],
+        "date_offset_days_ago": 1,
+        "body": "This week: new model releases, a roundup of AI agent frameworks, and the best conference talks you missed."
+      }
+    ]
+  },
+  {
+    "seed_key": "invoice_admin_email",
+    "subject": "Your receipt from Cloud Hosting Co.",
+    "snippet": "Your monthly invoice of $24.00 has been processed.",
+    "participants": ["billing@cloudhostingco.com", "demo@preploop.ai"],
+    "days_ago": 4,
+    "category": "invoice_admin",
+    "priority": "low",
+    "suggested_action": "No action needed - for your records",
+    "deadline_days_from_now": null,
+    "confidence": 0.95,
+    "needs_human_review": false,
+    "raw_messages": [
+      {
+        "from": "billing@cloudhostingco.com",
+        "to": ["demo@preploop.ai"],
+        "date_offset_days_ago": 4,
+        "body": "Your monthly invoice of $24.00 has been processed successfully. View your receipt in your account dashboard."
+      }
+    ]
+  },
+  {
+    "seed_key": "waiting_on_manager_email",
+    "subject": "Re: Project timeline sign-off",
+    "snippet": "I sent over the revised timeline for sign-off last week and haven't heard back yet.",
+    "participants": ["demo@preploop.ai", "manager@clientco.com"],
+    "days_ago": 7,
+    "category": "waiting_on_someone",
+    "priority": "medium",
+    "suggested_action": "Send a gentle nudge if no response by end of week",
+    "deadline_days_from_now": null,
+    "confidence": 0.82,
+    "needs_human_review": false,
+    "raw_messages": [
+      {
+        "from": "demo@preploop.ai",
+        "to": ["manager@clientco.com"],
+        "date_offset_days_ago": 7,
+        "body": "Hi - following up on the revised project timeline I sent over last week. Let me know if you need anything else from me before sign-off."
+      }
+    ]
+  },
+  {
+    "seed_key": "urgent_assessment_deadline",
+    "subject": "Reminder: Take-home assessment due tomorrow",
+    "snippet": "Just a reminder that your take-home assessment submission is due by 11:59 PM tomorrow.",
+    "participants": ["recruiting@techstartup.io", "demo@preploop.ai"],
+    "days_ago": 0,
+    "category": "urgent",
+    "priority": "high",
+    "suggested_action": "Finish and submit the assessment before the deadline",
+    "deadline_days_from_now": 1,
+    "confidence": 0.96,
+    "needs_human_review": true,
+    "raw_messages": [
+      {
+        "from": "recruiting@techstartup.io",
+        "to": ["demo@preploop.ai"],
+        "date_offset_days_ago": 0,
+        "body": "Just a reminder that your take-home assessment submission is due by 11:59 PM tomorrow. Let us know if you run into any issues."
+      }
+    ]
+  }
+]

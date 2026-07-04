@@ -1,0 +1,58 @@
+[
+  {
+    "seed_key": "resume_summary",
+    "doc_type": "resume",
+    "title": "Resume Summary",
+    "content": "Software engineer with experience across full-stack web development, distributed systems, and applied AI. Strong background in Python, TypeScript, and cloud infrastructure. Past roles include full-stack/travel-tech engineering at Amadeus, network monitoring tooling at GlobalNOC, and HPC scheduling research at the Simons Foundation. Comfortable owning projects end-to-end, from data modeling to production deployment.",
+    "doc_metadata": { "tags": ["resume", "summary"] }
+  },
+  {
+    "seed_key": "simons_hpc_project",
+    "doc_type": "project_note",
+    "title": "Simons Foundation - HPC Job Scheduling Project",
+    "content": "Worked on improving job-scheduling throughput for a high-performance computing cluster used by computational scientists. Built monitoring dashboards and analyzed scheduler logs to identify queueing bottlenecks, then prototyped a priority-aware scheduling policy that reduced average wait time for short jobs by roughly 30% in simulation. Collaborated closely with a research advisor and presented findings in weekly check-ins.",
+    "doc_metadata": { "tags": ["hpc", "research", "scheduling"], "company": "Simons Foundation" }
+  },
+  {
+    "seed_key": "amadeus_experience",
+    "doc_type": "project_note",
+    "title": "Amadeus - Full-Stack Travel Tech Engineering",
+    "content": "Built and maintained full-stack features for a travel-technology platform used by airlines and travel agencies. Worked across a Java/Spring backend and a React frontend, shipping features for itinerary search and booking workflows. Participated in on-call rotations and improved test coverage for a critical pricing service.",
+    "doc_metadata": { "tags": ["fullstack", "travel-tech"], "company": "Amadeus" }
+  },
+  {
+    "seed_key": "globalnoc_experience",
+    "doc_type": "project_note",
+    "title": "GlobalNOC - Network Monitoring Tooling",
+    "content": "Developed internal tooling for monitoring the health and performance of a large research-and-education network. Built alerting rules and dashboards that reduced mean-time-to-detect for outages, and automated a manual reporting process that previously took a full day each month down to a few minutes.",
+    "doc_metadata": { "tags": ["networking", "monitoring", "automation"], "company": "GlobalNOC" }
+  },
+  {
+    "seed_key": "personal_ai_assistant_project",
+    "doc_type": "project_note",
+    "title": "Personal AI Assistant Project",
+    "content": "Designed and built a personal AI assistant integrating calendar, email, and task data to proactively surface reminders and draft responses. Implemented retrieval-augmented generation over a personal knowledge base and a human-in-the-loop approval flow before any external action (like sending an email) was taken.",
+    "doc_metadata": { "tags": ["ai", "agents", "rag"] }
+  },
+  {
+    "seed_key": "ai_learning_planner_project",
+    "doc_type": "project_note",
+    "title": "AI Learning Planner Project",
+    "content": "Built a tool that generates personalized study plans by combining a user's stated goals with a knowledge base of curated learning resources, using LLM-based planning and spaced-repetition scheduling to sequence topics over time.",
+    "doc_metadata": { "tags": ["ai", "education", "planning"] }
+  },
+  {
+    "seed_key": "sample_job_description",
+    "doc_type": "job_description",
+    "title": "Software Engineer - LoVasco Consulting",
+    "content": "LoVasco Consulting is hiring a Software Engineer to join a small, senior engineering team building internal tooling and client-facing data platforms. Responsibilities include designing APIs, working with PostgreSQL, and collaborating directly with clients on requirements. Looking for strong fundamentals in backend development, clear communication, and comfort working in ambiguous, fast-moving environments.",
+    "doc_metadata": { "tags": ["job-description"], "company": "LoVasco Consulting" }
+  },
+  {
+    "seed_key": "sample_company_note",
+    "doc_type": "company_note",
+    "title": "Company Note - LoVasco Consulting",
+    "content": "LoVasco Consulting is a boutique software consultancy that partners with mid-size companies on data platform and internal tooling projects. Known for a flat team structure, direct client interaction for engineers, and a strong engineering culture that values pragmatic solutions over over-engineering.",
+    "doc_metadata": { "tags": ["company-note"], "company": "LoVasco Consulting" }
+  }
+]

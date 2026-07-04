@@ -1,0 +1,18 @@
+[
+  {
+    "seed_key": "tern_followup_due",
+    "thread_seed_key": "tern_engineer_followup",
+    "event_seed_key": null,
+    "meeting_type": "recruiter_interview",
+    "state": "followup_due",
+    "due_date_days_ago": 1
+  },
+  {
+    "seed_key": "lovasco_technical_interview_followup",
+    "thread_seed_key": null,
+    "event_seed_key": "technical_interview_next_week",
+    "meeting_type": "technical_interview",
+    "state": "waiting_on_other_person",
+    "due_date_days_from_now": 6
+  }
+]

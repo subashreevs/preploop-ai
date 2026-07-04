@@ -1,0 +1,25 @@
+[
+  { "key": "tone", "value": { "style": "warm_but_professional" } },
+  { "key": "keep_recruiter_replies_concise", "value": { "enabled": true } },
+  { "key": "preferred_meeting_hours", "value": { "earliest_hour": 10, "avoid_friday_afternoon": true } },
+  {
+    "key": "always_flag_senders",
+    "value": { "roles": ["recruiter", "professor", "manager", "hr", "immigration", "banking"] }
+  },
+  { "key": "never_auto_send", "value": { "enabled": true } },
+  {
+    "key": "followup_delay_days",
+    "value": {
+      "recruiter_interview": 6,
+      "professor_research": 10,
+      "networking": 7,
+      "client_project": 3
+    }
+  },
+  { "key": "interview_prep_star_format", "value": { "enabled": true } },
+  {
+    "key": "professor_meeting_prep_notes",
+    "value": { "mention_research_interests": true, "ask_thoughtful_questions": true }
+  },
+  { "key": "auto_draft_enabled", "value": { "enabled": false } }
+]
