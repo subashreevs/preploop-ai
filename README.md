@@ -83,9 +83,3 @@ To re-seed manually: `make seed`.
 make test-backend    # pytest
 make test-frontend   # vitest
 ```
-
-## Resume Bullets
-
-- Built PrepLoop AI, an agentic meeting and interview assistant integrating Gmail API, Google Calendar API, FastAPI, Next.js, PostgreSQL, and vector search to detect upcoming interviews/meetings, retrieve related context, and generate source-grounded prep briefs.
-- Implemented multi-agent workflows for inbox triage, meeting-context retrieval, interview preparation, thank-you email drafting, and follow-up tracking, with human-in-the-loop approval for all external actions.
-- Designed observability and evaluation features including tool-call logs, confidence scores, draft acceptance tracking, user feedback, and follow-up state management to improve reliability and transparency of AI-driven workflows.
